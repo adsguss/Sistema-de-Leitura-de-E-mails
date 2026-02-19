@@ -34,8 +34,10 @@ Pandas	Manipulação de dados
 OpenPyXL	Escrita em Excel
 ----------------
 ## 🗂️ Estrutura do Projeto
+
 email_reader/
-│
+
+
 ├── main.py            -> Orquestra o fluxo do programa
 
 ├── config.py          -> Configurações de acesso ao e-mail
@@ -59,16 +61,22 @@ email_reader/
 Ative verificação em duas etapas e gere uma senha de app:
 Google Conta → Segurança → Senhas de App
 
+
 2) Configurar credenciais
 
 No arquivo config.py:
 
 EMAIL = "seu_email@gmail.com"
+
 PASSWORD = "senha_de_app"
+
 IMAP_SERVER = "imap.gmail.com"
+
+
 
 3) Instalar dependências
 pip install -r requirements.txt
+
 
 4) Executar
 python main.py
