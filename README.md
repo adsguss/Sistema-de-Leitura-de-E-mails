@@ -4,7 +4,7 @@ Automação desenvolvida em Python que simula uma rotina administrativa real: le
 
 O objetivo do projeto é eliminar tarefas manuais repetitivas, reduzir erros operacionais e demonstrar aplicação prática de automação de processos (RPA simples).
 
-🚀 Funcionalidades
+##🚀 Funcionalidades
 
 Conecta automaticamente a uma caixa de e-mail (IMAP)
 
@@ -20,14 +20,15 @@ Salva automaticamente em planilha Excel
 
 Atualiza a planilha a cada execução
 
-🧩 Tecnologias Utilizadas
+##🧩 Tecnologias Utilizadas
 Tecnologia	Função
 Python	Linguagem principal
 IMAP	Leitura de e-mails
 Regex	Extração de dados do texto
 Pandas	Manipulação de dados
 OpenPyXL	Escrita em Excel
-🗂️ Estrutura do Projeto
+
+##🗂️ Estrutura do Projeto
 email_reader/
 │
 ├── main.py            -> Orquestra o fluxo do programa
@@ -40,7 +41,7 @@ email_reader/
 
 
 
-⚙️ Configuração
+##⚙️ Configuração
 1) Criar senha de aplicativo do Gmail
 
 Ative verificação em duas etapas e gere uma senha de app:
@@ -60,7 +61,7 @@ pip install -r requirements.txt
 4) Executar
 python main.py
 
-📄 Formato esperado do e-mail
+##📄 Formato esperado do e-mail
 
 Exemplo de pedido:
 
@@ -73,7 +74,7 @@ Data: 12/02/2026
 
 O sistema identificará automaticamente e adicionará na planilha.
 
-🎯 Objetivo do Projeto
+##🎯 Objetivo do Projeto
 
 Demonstrar aplicação prática de automação em tarefas administrativas, simulando cenários comuns em empresas:
 
@@ -85,7 +86,7 @@ Registro em planilhas
 
 Redução de erros humanos
 
-💡 Possíveis melhorias futuras
+##💡 Possíveis melhorias futuras
 
 Interface gráfica
 
