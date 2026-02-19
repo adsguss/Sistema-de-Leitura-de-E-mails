@@ -1,4 +1,4 @@
-📧 Sistema de Leitura de E-mails e Geração Automática de Planilha
+# 📧 Sistema de Leitura de E-mails e Geração Automática de Planilha
 
 Automação desenvolvida em Python que simula uma rotina administrativa real: leitura de pedidos recebidos por e-mail e registro automático em planilha Excel.
 
