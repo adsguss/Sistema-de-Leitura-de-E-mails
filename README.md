@@ -22,26 +22,38 @@ Atualiza a planilha a cada execução
 ------------------
 ## 🧩 Tecnologias Utilizadas
 Tecnologia	Função
+
 Python	Linguagem principal
+
 IMAP	Leitura de e-mails
+
 Regex	Extração de dados do texto
+
 Pandas	Manipulação de dados
+
 OpenPyXL	Escrita em Excel
 ----------------
 ## 🗂️ Estrutura do Projeto
 email_reader/
 │
 ├── main.py            -> Orquestra o fluxo do programa
+
 ├── config.py          -> Configurações de acesso ao e-mail
+
 ├── email_service.py   -> Conexão e leitura dos e-mails
+
 ├── parser.py          -> Extração de dados do texto
+
 ├── excel_service.py   -> Escrita e atualização da planilha
+
 ├── requirements.txt   -> Dependências
+
 └── pedidos.xlsx       -> Planilha gerada automaticamente
 
 -----------------
 
 ## ⚙️ Configuração
+
 1) Criar senha de aplicativo do Gmail
 
 Ative verificação em duas etapas e gere uma senha de app:
